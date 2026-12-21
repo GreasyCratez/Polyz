@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "polyz",
+  "kind": "instrument",
+  "style": "polysynth",
+  "family": "Synth",
+  "tags": ["analog-modeling", "polyphonic", "ladder-filter", "mod-matrix", "lo-fi", "chorus", "phaser", "pads"],
+  "clap": ["instrument", "synthesizer", "stereo"],
+  "vst3": "Instrument|Synth"
+}

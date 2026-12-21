@@ -1,0 +1,16 @@
+{
+  "name": "Polyz",
+  "manufacturer": "GreasyCratez",
+  "version": "1.6.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "GcPm",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/polyz-arm32.so",
+  "file64": "VST/polyz-arm64.so",
+  "description": "Analog-modelling polysynth: Trio VCO, Duo VCO and DCO oscillator models, oscillator colour by era (8-bit, 12-bit, companded, tube and tape machines with bit, sample-rate and distortion controls), ladder / cascade / state-variable / Sallen-Key filters and a gritty Russian op-amp filter (Overload, Scream, Starve, Growl), two envelopes, two LFOs, an 8-slot mod matrix, chorus, phaser, delay and plate reverb.",
+  "author": "GreasyCratez",
+  "license": "MIT"
+}
